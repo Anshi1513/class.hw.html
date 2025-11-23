@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title> </title>
+
+</head>
+
+
+<body>
+    <p id="demo"></p>
+    <p id="demo1"></p>
+    <p id="book"></p>
+    <script>
+        class student {
+            constructor(name, year) {
+                this.name = name;
+                this.year = year;
+            }
+
+            age() {
+                let date = new Date();
+                return date.getFullYear() - this.year;
+            }
+        }
+        student1 = new student('Anshika', 2013);
+        document.getElementById("demo").innerHTML = "My name is " + student1.name;
+        document.getElementById("demo1").innerHTML = " I am " + student1.age() + " years old";
+
+
+        class Book {
+            constructor(series) {
+                this.bookname = book;
+            }
+            present() {
+                return 'I have the ' + this.Book;
+            }
+
+        }
+
+        class Author extends Book {
+            constructor(book, author) {
+                super(book);
+                this.author = author;
+            }
+
+            show() {
+                return this.present() + ', it is written by  ' + this.author;
+            }
+        }
+
+        let myBook = new Author("undefined", "Cyna edison");
+        document.getElementById("book").innerHTML = myBook.show();
+
+
+
+    </script>
+
+</body>
+
+</html>
